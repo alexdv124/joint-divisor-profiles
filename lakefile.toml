@@ -1,0 +1,12 @@
+name = "joint_divisor_profiles"
+version = "0.1.0"
+defaultTargets = ["JointProfiles"]
+
+[[lean_lib]]
+name = "JointProfiles"
+allowNonModules = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "9d581dfff2e41de989072ea63abf3daf69311520"
